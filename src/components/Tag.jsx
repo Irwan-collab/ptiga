@@ -13,10 +13,13 @@ const Tag = ({tagName, selectTag, selected}) => {
   console.log("tagName", tagName, "selectTag:", selectTag)
   return (
     
-        <button type="button" 
-        className='tag' 
-        onClick={() => 
-          selectTag(tagName)}> {tagName}</button>
+        <button 
+           type='button' 
+           className='tag' 
+           style = {selected ? tagStyle[tagName] :tagStyle.default}
+           onClick={() => 
+           selectTag(tagName)}> {tagName}
+        </button>
   )
 }
 
